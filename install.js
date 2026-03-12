@@ -8,6 +8,13 @@ module.exports = {
         ]
       }
     },
+    {
+      method: "fs.copy",
+      params: {
+        src: "app.py",
+        dest: "app/hugging_face/app.py"
+      }
+    },
     // Install the matanyone2 package (pip install -e .) and the hugging_face requirements
     {
       method: "shell.run",
