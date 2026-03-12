@@ -1,7 +1,5 @@
 {
-  "title": "MatAnyone2",
-  "description": "",
-  "icon": "icon.png",
-  "links": [],
-  "posts": []
+  "title": "MatAnyone 2",
+  "description": "Practical human video matting framework that preserves fine details. Drop your video, assign target masks with a few clicks, and get foreground/alpha matting results.",
+  "icon": "icon.png"
 }
